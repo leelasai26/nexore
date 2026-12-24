@@ -299,3 +299,227 @@ button:hover {
   color: white;
   border-color: #64748b;
 }
+
+/* Navigation Bar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 5%;
+  background: #1e40af;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.navbar h2 {
+  color: white;
+  margin: 0;
+}
+
+.navbar div {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  flex-wrap: wrap;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.navbar a:hover {
+  color: #bfdbfe;
+}
+
+/* Home Page */
+.hero-section {
+  text-align: center;
+  padding: 65px 20px;
+  background: #f4f7fb;
+}
+
+.hero-section h1 {
+  font-size: 38px;
+  color: #1e293b;
+  margin-bottom: 15px;
+}
+
+.hero-section p {
+  color: #475569;
+  margin-bottom: 25px;
+}
+
+.hero-section button {
+  padding: 13px 25px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* Courses */
+.courses-section {
+  padding: 35px 5%;
+  background: #f4f7fb;
+}
+
+.courses-section h2 {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.courses-section .course-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+}
+
+.courses-section .course-card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.courses-section .course-info button {
+  width: 100%;
+  padding: 12px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+footer {
+  background: #1f2937;
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
+
+/* Popular Course Images */
+.courses-section .course-card {
+  padding: 0;
+  overflow: hidden;
+  background: white;
+  border-radius: 14px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.10);
+}
+
+.courses-section .course-card img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  display: block;
+}
+
+.courses-section .course-info {
+  padding: 20px;
+}
+
+.courses-section .course-info h3 {
+  min-height: 45px;
+  color: #1e293b;
+  margin-bottom: 15px;
+}
+
+.courses-section .course-info button {
+  width: 100%;
+  padding: 12px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.courses-section .course-card:hover {
+  transform: translateY(-5px);
+  transition: 0.3s;
+}
+
+@media (max-width: 700px) {
+  .navbar {
+    justify-content: center;
+  }
+
+  .navbar div {
+    justify-content: center;
+  }
+}
+
+/* Proper Popular Courses Layout */
+
+.courses-section {
+  padding: 40px 5%;
+  background: #f4f7fb;
+}
+
+.courses-section .course-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+  width: 100%;
+}
+
+.courses-section .course-card {
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+  width: 100%;
+  min-width: 0;
+  min-height: 350px;
+  overflow: hidden;
+  background: white;
+  border-radius: 14px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.10);
+}
+
+.courses-section .course-card img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+}
+
+.courses-section .course-info {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 20px;
+}
+
+.courses-section .course-info h3 {
+  min-height: 48px;
+  margin: 0 0 15px;
+}
+
+.courses-section .course-info a {
+  margin-top: auto;
+}
+
+.courses-section .course-info button {
+  width: 100%;
+  padding: 12px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+@media (max-width: 800px) {
+  .courses-section .course-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 550px) {
+  .courses-section .course-grid {
+    grid-template-columns: 1fr;
+  }
+}
